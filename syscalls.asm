@@ -1,4 +1,4 @@
-; Basic Direct Syscall Example
+; Basic Indirect Syscall Example
 
 .data
 

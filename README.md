@@ -1,5 +1,5 @@
-# Direct-Syscall-Example
-Basic Direct Syscall Example on C++ &amp; ASM
+# Indirect-Syscall-Example
+Basic Indirect Syscall Example on C++ &amp; ASM
 
 This repository demonstrates the Direct Syscall technique for educational purposes, intended for aspiring white-hat hackers; it does not perform any actual malicious actions.
 
